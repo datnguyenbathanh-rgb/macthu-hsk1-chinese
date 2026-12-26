@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.tts_cache/
+scratch_audio/
+.tmp_subs*
+*.local
+.DS_Store
+Thumbs.db
